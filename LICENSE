@@ -1,5 +1,5 @@
-π-Cipher (P}_C{Ph3Я) Free Commercial & Security-Verified License
-Version 1.0, January 2027
+π-Cipher (P}_C{Ph3Я) Free Commercial & Security-Notification License
+Version 1.1, January 2027
 
 Copyright (c) 2026-2027 Vitalij Baldov (vitalijbaldov-cmyk). All rights reserved.
 
@@ -12,31 +12,26 @@ Software by a legal entity, business, or individual for commercial operations,
 internal corporate infrastructure, or provision of services.
 
 2. PERMITTED USES (PERSONAL & SECURITY AUDIT)
-Permission is hereby granted, free of charge, to any individual to:
+Permission is hereby granted, free of charge, to any individual or organization to:
 (a) Download, compile, and execute the Software for personal, non-commercial use;
-(b) Inspect, analyze, and test the Software solely for the purpose of independent
-    security auditing, cryptographic verification, and reporting vulnerabilities
-    directly to the Author.
+(b) Inspect, analyze, and test the Software for independent security auditing,
+    cryptographic verification, and reporting vulnerabilities to the Author.
 
-3. FREE COMMERCIAL USE (SUBJECT TO MANDATORY SECURITY REVIEW)
-Commercial Use of the Software is granted completely FREE OF CHARGE (royalty-free),
-provided that ALL of the following conditions are met prior to production deployment:
-(a) The organization or individual submits a formal deployment request to the Author
-    describing the intended architecture, key management practices, and environment;
-(b) The deployment passes a mandatory security configuration review by the Author
-    (or an Author-approved auditor) to ensure proper cryptographic hygiene and
-    prevent misconfiguration;
-(c) Written security clearance confirmation is issued by the Author.
+3. FREE COMMERCIAL USE (SECURITY NOTIFICATION)
+Commercial Use of the Software is permitted completely FREE OF CHARGE (royalty-free),
+provided that prior to production deployment, the user sends a brief technical
+notification via email to the Author (as listed in SECURITY.md) containing:
+(a) General description of the deployment environment and use case;
+(b) Overview of key management and storage practices (e.g., OS keyring, key-file)
+    so the Author can verify that no insecure configurations are used.
 
 4. STRICT RESTRICTIONS
-Without prior written permission signed by the Author, you may NOT:
-(a) Deploy the Software in a commercial or production environment without completing
-    the mandatory security verification described in Section 3;
-(b) Modify, adapt, or distribute altered versions of the Software or its domain
+Without prior written consent, you may NOT:
+(a) Modify, adapt, or distribute altered versions of the Software or its domain
     constant (pi.b64);
-(c) Redistribute, sublicense, sell, rent, or host unofficial mirrors of the Software;
-(d) Use the names "π-Cipher", "P}_C{Ph3Я", "pi-cipher", or the Author's
-    identity/signing keys to endorse unverified deployments or derivative products.
+(b) Redistribute, sublicense, sell, rent, or host unofficial mirrors of the Software;
+(c) Use the names "π-Cipher", "P}_C{Ph3Я", "pi-cipher", or the Author's
+    signing keys to endorse modified or derivative products.
 
 5. DISCLAIMER OF WARRANTY & LIMITATION OF LIABILITY
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
