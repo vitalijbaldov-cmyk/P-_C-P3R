@@ -1,12 +1,12 @@
-π-Cipher (P}_C{Ph3Я) Free Commercial & Security-Notification License
+﻿π-Cipher (P}_C{Ph3Я) Free Commercial & Security-Notification License
 Version 1.1, January 2027
 
-Copyright (c) 2026-2027 Vitalij Baldov (vitalijbaldov-cmyk). All rights reserved.
+Copyright (c) 2026-2027 Vitalij Baldov (N0-TR4C3 Labs / vitalijbaldov-cmyk). All rights reserved.
 
 1. DEFINITIONS
 "Software" refers to the π-Cipher (P}_C{Ph3Я) source code, compiled binaries,
 domain constants (pi.b64), documentation, and associated files in this repository.
-"Author" refers to Vitalij Baldov (GitHub: vitalijbaldov-cmyk).
+"Author" refers to Vitalij Baldov, founder of N0-TR4C3 Labs (GitHub: vitalijbaldov-cmyk).
 "Commercial Use" refers to any deployment, integration, or operation of the
 Software by a legal entity, business, or individual for commercial operations,
 internal corporate infrastructure, or provision of services.
@@ -20,7 +20,7 @@ Permission is hereby granted, free of charge, to any individual or organization 
 3. FREE COMMERCIAL USE (SECURITY NOTIFICATION)
 Commercial Use of the Software is permitted completely FREE OF CHARGE (royalty-free),
 provided that prior to production deployment, the user sends a brief technical
-notification via email to the Author (as listed in SECURITY.md) containing:
+notification via email to N0-TR4C3 Labs (as listed in SECURITY.md) containing:
 (a) General description of the deployment environment and use case;
 (b) Overview of key management and storage practices (e.g., OS keyring, key-file)
     so the Author can verify that no insecure configurations are used.
@@ -30,15 +30,15 @@ Without prior written consent, you may NOT:
 (a) Modify, adapt, or distribute altered versions of the Software or its domain
     constant (pi.b64);
 (b) Redistribute, sublicense, sell, rent, or host unofficial mirrors of the Software;
-(c) Use the names "π-Cipher", "P}_C{Ph3Я", "pi-cipher", or the Author's
-    signing keys to endorse modified or derivative products.
+(c) Use the names "π-Cipher", "P}_C{Ph3Я", "pi-cipher", "N0-TR4C3 Labs", or the
+    Author's signing keys to endorse modified or derivative products.
 
 5. DISCLAIMER OF WARRANTY & LIMITATION OF LIABILITY
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
 FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. IN NO EVENT SHALL THE
-AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, DATA LOSS, OR OTHER LIABILITY
-ARISING FROM THE USE OR INABILITY TO USE THE SOFTWARE.
+AUTHOR OR N0-TR4C3 LABS BE LIABLE FOR ANY CLAIM, DAMAGES, DATA LOSS, OR OTHER
+LIABILITY ARISING FROM THE USE OR INABILITY TO USE THE SOFTWARE.
 
 6. GOVERNING LAW
 This License shall be governed by and construed in accordance with the laws
