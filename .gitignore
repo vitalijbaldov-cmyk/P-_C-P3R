@@ -1,0 +1,27 @@
+# Скомпилированные бинарники и объектные файлы
+*.exe
+*.o
+*.obj
+pi-cipher
+pi-cipher-linux-*
+pi-cipher-macos-*
+pi-cipher-windows-*
+build/
+obj/
+dist/
+
+# Временные файлы и подписи релизов (они идут только в Releases)
+*.sig
+*.tmp-*
+SHA256SUMS.txt
+allowed_signers
+
+# Личные ключи и зашифрованные тестовые файлы (строго не публиковать!)
+*.key
+*.pfx
+*.pi
+*.pitxt
+
+1.enc
+1.txt
+build.log
